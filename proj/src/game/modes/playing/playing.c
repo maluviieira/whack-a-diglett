@@ -51,7 +51,7 @@ void draw_points_counter() {
   int counter_width = 200;
   int counter_x = 800 - counter_width - 10;
 
-  int points_label_width = 8 * 8 * 2;
+  int points_label_width = 8 * 8 * 2; 
 
   int number_area_x = counter_x + 10 + points_label_width;
 
